@@ -1,0 +1,2394 @@
+{
+ "hikvision": [
+  [
+   "0C:75:D2",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "54:8C:81",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "24:48:45",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "EC:C8:9C",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "8C:E7:48",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "24:28:FD",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "AC:B9:2F",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "D4:E8:53",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "24:0F:9B",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "C0:6D:ED",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "24:32:AE",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "E0:BA:AD",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "E0:CA:3C",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "DC:07:F8",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "64:DB:8B",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "94:E1:AC",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "58:03:FB",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "44:47:CC",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "98:DF:82",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "C0:56:E3",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "BC:AD:28",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "80:F5:AE",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "BC:29:78",
+   "Prama Hikvision India Private Limited"
+  ],
+  [
+   "A4:29:02",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "84:94:59",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "18:80:25",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "08:CC:81",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "A4:14:37",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "F8:4D:FC",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "84:9A:40",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "C0:51:7E",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "2C:A5:9C",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "40:AC:BF",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "98:F1:12",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "98:9D:E5",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "3C:1B:F8",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "4C:1F:86",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "28:57:BE",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "58:50:ED",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "10:12:FB",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "4C:F5:DC",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "98:8B:0A",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "80:7C:62",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "BC:9B:5E",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "18:68:CB",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "BC:BA:C2",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "AC:CB:51",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "80:BE:AF",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "04:03:12",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "EC:A9:71",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "E4:D5:8B",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "C8:A7:02",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "A4:4B:D9",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "88:DE:39",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "4C:62:DF",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "44:19:B6",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "BC:5E:33",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "FC:9F:FD",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "E8:A0:ED",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "5C:34:5B",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "4C:BD:8F",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "24:B1:05",
+   "Prama Hikvision India Private Limited"
+  ],
+  [
+   "34:09:62",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "A4:A4:59",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "80:48:9F",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "E0:DF:13",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "DC:D2:6A",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "50:E5:38",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "A0:FF:0C",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "08:54:11",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "74:3F:C2",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "A4:D5:C2",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "C4:2F:90",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "54:C4:15",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "B4:A3:82",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "68:6D:BC",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "08:A1:89",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ],
+  [
+   "44:A6:42",
+   "Hangzhou Hikvision Digital Technology Co.,Ltd."
+  ]
+ ],
+ "tp_link_tapo": [
+  [
+   "68:DD:B7",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "14:D8:64",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "AC:84:C6",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "6C:B1:58",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "24:69:68",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "34:F7:16",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "D8:07:B6",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "64:6E:97",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "D0:37:45",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "60:3A:7C",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "54:A7:03",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "B0:BE:76",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "34:E8:94",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "94:D9:B3",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "B0:95:8E",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "C0:25:E9",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "00:27:19",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "40:16:9F",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "F4:EC:38",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "80:89:17",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "90:F6:52",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "14:CF:92",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "20:DC:E6",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "14:CC:20",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "54:C8:0F",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "E4:D3:32",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "C4:E9:84",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "28:2C:B2",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "E8:DE:27",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "BC:D1:77",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "F8:CE:21",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "F8:C9:03",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "40:ED:00",
+   "TP-Link Systems Inc"
+  ],
+  [
+   "78:8C:B5",
+   "TP-Link Systems Inc"
+  ],
+  [
+   "20:23:51",
+   "TP-Link Systems Inc"
+  ],
+  [
+   "D8:44:89",
+   "TP-Link Systems Inc"
+  ],
+  [
+   "60:83:E7",
+   "TP-Link Systems Inc"
+  ],
+  [
+   "A8:6E:84",
+   "TP-Link Systems Inc"
+  ],
+  [
+   "00:31:92",
+   "TP-Link Systems Inc"
+  ],
+  [
+   "1C:61:B4",
+   "TP-Link Systems Inc"
+  ],
+  [
+   "9C:A2:F4",
+   "TP-Link Systems Inc"
+  ],
+  [
+   "CC:68:B6",
+   "TP-Link Systems Inc"
+  ],
+  [
+   "F0:A7:31",
+   "TP-Link Systems Inc"
+  ],
+  [
+   "48:C3:81",
+   "TP-Link Systems Inc."
+  ],
+  [
+   "CC:BA:BD",
+   "TP-Link Systems Inc."
+  ],
+  [
+   "3C:78:95",
+   "TP-Link Systems Inc."
+  ],
+  [
+   "3C:6A:48",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "DC:00:77",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "F4:2A:7D",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "C0:C9:E3",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "F8:8C:21",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "60:32:B1",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "98:DA:C4",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "CC:08:FB",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "D4:6E:0E",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "00:14:78",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "30:FC:68",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "00:19:E0",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "00:25:86",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "54:E6:FC",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "74:EA:3A",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "F8:1A:67",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "EC:17:2F",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "14:E6:E4",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "50:C7:BF",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "A8:57:4E",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "E8:94:F6",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "1C:FA:68",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "C0:4A:00",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "74:39:89",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "30:68:93",
+   "TP-Link Systems Inc."
+  ],
+  [
+   "EC:75:0C",
+   "TP-Link Systems Inc."
+  ],
+  [
+   "98:BA:5F",
+   "TP-Link Systems Inc."
+  ],
+  [
+   "98:03:8E",
+   "TP-Link Systems Inc."
+  ],
+  [
+   "E0:28:0A",
+   "TP-Link Systems Inc."
+  ],
+  [
+   "8C:86:DD",
+   "TP-Link Systems Inc."
+  ],
+  [
+   "30:DE:4B",
+   "TP-Link Systems Inc"
+  ],
+  [
+   "68:7F:F0",
+   "TP-Link Systems Inc"
+  ],
+  [
+   "A8:42:A1",
+   "TP-Link Systems Inc"
+  ],
+  [
+   "C0:06:C3",
+   "TP-Link Systems Inc"
+  ],
+  [
+   "7C:C2:C6",
+   "TP-Link Systems Inc"
+  ],
+  [
+   "50:3D:D1",
+   "TP-Link Systems Inc."
+  ],
+  [
+   "94:EF:50",
+   "TP-Link Systems Inc."
+  ],
+  [
+   "60:29:2B",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "78:44:FD",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "F4:84:8D",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "68:77:24",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "40:3F:8C",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "E4:C3:2A",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "90:9A:4A",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "80:EA:07",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "50:D4:F7",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "D0:76:E7",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "9C:A6:15",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "0C:4B:54",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "7C:8B:CA",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "B0:4E:26",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "C0:E4:2D",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "8C:A6:DF",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "84:16:F9",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "18:D6:C7",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "08:1F:71",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "C0:61:18",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "00:1D:0F",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "88:25:93",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "6C:E8:73",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "C4:6E:1F",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "50:FA:84",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "44:B3:2D",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "00:23:CD",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "D8:5D:4C",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "A0:F3:C1",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "D8:15:0D",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "CC:34:29",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "4C:10:D5",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "60:A3:E3",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "04:C8:45",
+   "TP-Link Systems Inc."
+  ],
+  [
+   "20:36:26",
+   "TP-Link Systems Inc"
+  ],
+  [
+   "B0:A7:B9",
+   "TP-Link Systems Inc"
+  ],
+  [
+   "6C:5A:B0",
+   "TP-Link Systems Inc"
+  ],
+  [
+   "5C:62:8B",
+   "TP-Link Systems Inc"
+  ],
+  [
+   "AC:15:A2",
+   "TP-Link Systems Inc"
+  ],
+  [
+   "F0:09:0D",
+   "TP-Link Systems Inc"
+  ],
+  [
+   "E8:48:B8",
+   "TP-Link Systems Inc"
+  ],
+  [
+   "78:20:51",
+   "TP-Link Systems Inc."
+  ],
+  [
+   "B4:5B:D1",
+   "TP-Link Systems Inc."
+  ],
+  [
+   "80:3C:04",
+   "TP-Link Systems Inc."
+  ],
+  [
+   "F4:F5:0B",
+   "TP-Link Systems Inc."
+  ],
+  [
+   "04:0F:66",
+   "TP-Link Systems Inc."
+  ],
+  [
+   "D8:F1:2E",
+   "TP-Link Systems Inc."
+  ],
+  [
+   "10:5A:95",
+   "TP-Link Systems Inc."
+  ],
+  [
+   "78:60:5B",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "04:F9:F8",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "48:0E:EC",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "50:3E:AA",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "F4:6D:2F",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "18:F2:2C",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "98:97:CC",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "18:A6:F7",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "58:41:20",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "3C:06:A7",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "B0:95:75",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "98:48:27",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "68:FF:7B",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "80:8F:1D",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "0C:80:63",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "48:7D:2E",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "B8:F8:83",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "DC:FE:18",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "70:4F:57",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "28:EE:52",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "30:B4:9E",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "1C:44:19",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "F8:D1:11",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "B0:48:7A",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "94:0C:6D",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "64:70:02",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "10:FE:ED",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "64:56:01",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "EC:26:CA",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "3C:46:D8",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "14:75:90",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "50:BD:5F",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "D0:C7:C0",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "14:86:92",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "A8:15:4D",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "D4:01:6D",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "0C:82:68",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "80:AE:54",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "BC:07:1D",
+   "TP-Link Systems Inc."
+  ],
+  [
+   "3C:6A:D2",
+   "TP-Link Systems Inc."
+  ],
+  [
+   "A8:29:48",
+   "TP-Link Systems Inc."
+  ],
+  [
+   "E0:D3:62",
+   "TP-Link Systems Inc."
+  ],
+  [
+   "E4:FA:C4",
+   "TP-Link Systems Inc"
+  ],
+  [
+   "14:EB:B6",
+   "TP-Link Systems Inc"
+  ],
+  [
+   "54:AF:97",
+   "TP-Link Systems Inc"
+  ],
+  [
+   "B0:19:21",
+   "TP-Link Systems Inc"
+  ],
+  [
+   "50:91:E3",
+   "TP-Link Systems Inc"
+  ],
+  [
+   "B4:B0:24",
+   "TP-Link Systems Inc"
+  ],
+  [
+   "28:87:BA",
+   "TP-Link Systems Inc"
+  ],
+  [
+   "34:60:F9",
+   "TP-Link Systems Inc"
+  ],
+  [
+   "9C:53:22",
+   "TP-Link Systems Inc"
+  ],
+  [
+   "48:22:54",
+   "TP-Link Systems Inc"
+  ],
+  [
+   "3C:52:A1",
+   "TP-Link Systems Inc"
+  ],
+  [
+   "10:27:F5",
+   "TP-Link Systems Inc"
+  ],
+  [
+   "5C:A6:E6",
+   "TP-Link Systems Inc"
+  ],
+  [
+   "3C:64:CF",
+   "TP-Link Systems Inc"
+  ],
+  [
+   "40:AE:30",
+   "TP-Link Systems Inc"
+  ],
+  [
+   "40:95:95",
+   "TP-Link Systems Inc."
+  ],
+  [
+   "48:5F:08",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "F8:6F:B0",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "EC:60:73",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "A4:1A:3A",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "3C:84:6A",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "84:D8:1B",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "D8:47:32",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "74:DA:88",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "CC:32:E5",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "1C:3B:F3",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "7C:B5:9B",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "D8:0D:17",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "74:05:A5",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "54:75:95",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "C4:71:54",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "8C:21:0A",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "20:6B:E7",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "34:96:72",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "00:0A:EB",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "98:DE:D0",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "EC:08:6B",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "A4:2B:B0",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "00:21:27",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "EC:88:8F",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "64:66:B3",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "F0:F3:36",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "BC:46:99",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "F4:83:CD",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "FC:D7:33",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "5C:89:9A",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "5C:63:BF",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "E0:05:C5",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "38:83:45",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "F4:F2:6D",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "90:AE:1B",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "60:E3:27",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "08:57:00",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "30:B5:C2",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "9C:21:6A",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "78:A1:06",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "0C:72:2C",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "24:5A:5F",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "8C:90:2D",
+   "TP-Link Systems Inc."
+  ],
+  [
+   "9C:47:82",
+   "TP-LINK TECHNOLOGIES CO.,LTD."
+  ],
+  [
+   "0C:EF:15",
+   "TP-Link Systems Inc."
+  ],
+  [
+   "7C:F1:7E",
+   "TP-Link Systems Inc"
+  ],
+  [
+   "98:25:4A",
+   "TP-Link Systems Inc"
+  ],
+  [
+   "74:FE:CE",
+   "TP-Link Systems Inc"
+  ],
+  [
+   "24:2F:D0",
+   "TP-Link Systems Inc"
+  ],
+  [
+   "DC:62:79",
+   "TP-Link Systems Inc"
+  ],
+  [
+   "00:5F:67",
+   "TP-Link Systems Inc"
+  ],
+  [
+   "60:A4:B7",
+   "TP-Link Systems Inc"
+  ],
+  [
+   "5C:E9:31",
+   "TP-Link Systems Inc"
+  ],
+  [
+   "5C:A6:4F",
+   "TP-Link Systems Inc."
+  ]
+ ],
+ "tuya": [
+  [
+   "1C:90:FF",
+   "Tuya Smart Inc."
+  ],
+  [
+   "FC:3C:D7",
+   "Tuya Smart Inc."
+  ],
+  [
+   "FC:67:1F",
+   "Tuya Smart Inc."
+  ],
+  [
+   "CC:8C:BF",
+   "Tuya Smart Inc."
+  ],
+  [
+   "38:1F:8D",
+   "Tuya Smart Inc."
+  ],
+  [
+   "10:D5:61",
+   "Tuya Smart Inc."
+  ],
+  [
+   "84:E3:42",
+   "Tuya Smart Inc."
+  ],
+  [
+   "D4:A6:51",
+   "Tuya Smart Inc."
+  ],
+  [
+   "B8:06:0D",
+   "Tuya Smart Inc."
+  ],
+  [
+   "38:2C:E5",
+   "Tuya Smart Inc."
+  ],
+  [
+   "38:A5:C9",
+   "Tuya Smart Inc."
+  ],
+  [
+   "F8:17:2D",
+   "Tuya Smart Inc."
+  ],
+  [
+   "D8:C8:0C",
+   "Tuya Smart Inc."
+  ],
+  [
+   "00:33:7A",
+   "Tuya Smart Inc."
+  ],
+  [
+   "C4:82:E1",
+   "Tuya Smart Inc."
+  ],
+  [
+   "10:5A:17",
+   "Tuya Smart Inc."
+  ],
+  [
+   "C0:F8:53",
+   "Tuya Smart Inc."
+  ],
+  [
+   "3C:0B:59",
+   "Tuya Smart Inc."
+  ],
+  [
+   "BC:35:1E",
+   "Tuya Smart Inc."
+  ],
+  [
+   "18:DE:50",
+   "Tuya Smart Inc."
+  ],
+  [
+   "A0:92:08",
+   "Tuya Smart Inc."
+  ],
+  [
+   "7C:F6:66",
+   "Tuya Smart Inc."
+  ],
+  [
+   "70:89:76",
+   "Tuya Smart Inc."
+  ],
+  [
+   "18:69:D8",
+   "Tuya Smart Inc."
+  ],
+  [
+   "D8:D6:68",
+   "Tuya Smart Inc."
+  ],
+  [
+   "80:64:7C",
+   "Tuya Smart Inc."
+  ],
+  [
+   "A8:80:55",
+   "Tuya Smart Inc."
+  ],
+  [
+   "50:8B:B9",
+   "Tuya Smart Inc."
+  ],
+  [
+   "D8:1F:12",
+   "Tuya Smart Inc."
+  ],
+  [
+   "50:8A:06",
+   "Tuya Smart Inc."
+  ],
+  [
+   "68:57:2D",
+   "Tuya Smart Inc."
+  ],
+  [
+   "4C:A9:19",
+   "Tuya Smart Inc."
+  ]
+ ],
+ "panasonic_connect": [
+  [
+   "B8:20:8E",
+   "Panasonic Connect Co., Ltd."
+  ],
+  [
+   "4C:36:4E",
+   "Panasonic Connect Co., Ltd."
+  ],
+  [
+   "BC:3E:0B",
+   "Panasonic Connect Co., Ltd."
+  ],
+  [
+   "9C:61:1D",
+   "Panasonic Corporation of North America"
+  ]
+ ],
+ "fn_link": [
+  [
+   "D4:8A:3B",
+   "HUNAN FN-LINK TECHNOLOGY LIMITED"
+  ],
+  [
+   "48:D8:90",
+   "FN-LINK TECHNOLOGY LIMITED"
+  ],
+  [
+   "AC:64:CF",
+   "FN-LINK TECHNOLOGY LIMITED"
+  ],
+  [
+   "C4:3A:35",
+   "FN-LINK TECHNOLOGY LIMITED"
+  ],
+  [
+   "AC:5D:5C",
+   "FN-LINK TECHNOLOGY LIMITED"
+  ],
+  [
+   "80:5E:4F",
+   "FN-LINK TECHNOLOGY LIMITED"
+  ],
+  [
+   "88:83:5D",
+   "FN-LINK TECHNOLOGY LIMITED"
+  ],
+  [
+   "A0:F4:59",
+   "FN-LINK TECHNOLOGY LIMITED"
+  ],
+  [
+   "58:63:56",
+   "FN-LINK TECHNOLOGY LIMITED"
+  ],
+  [
+   "40:80:E1",
+   "FN-LINK TECHNOLOGY Ltd."
+  ],
+  [
+   "A8:96:09",
+   "FN-LINK TECHNOLOGY Ltd."
+  ],
+  [
+   "80:9D:65",
+   "FN-LINK TECHNOLOGY Ltd."
+  ],
+  [
+   "B8:4D:43",
+   "HUNAN FN-LINK TECHNOLOGY LIMITED"
+  ],
+  [
+   "20:57:9E",
+   "HUNAN FN-LINK TECHNOLOGY LIMITED"
+  ],
+  [
+   "7C:25:DA",
+   "FN-LINK TECHNOLOGY LIMITED"
+  ],
+  [
+   "D4:D2:D6",
+   "FN-LINK TECHNOLOGY LIMITED"
+  ],
+  [
+   "A0:2C:36",
+   "FN-LINK TECHNOLOGY LIMITED"
+  ],
+  [
+   "54:E4:BD",
+   "FN-LINK TECHNOLOGY LIMITED"
+  ],
+  [
+   "40:F4:C9",
+   "FN-LINK TECHNOLOGY Ltd."
+  ],
+  [
+   "A4:E8:8D",
+   "FN-LINK TECHNOLOGY Ltd."
+  ],
+  [
+   "70:68:71",
+   "FN-LINK TECHNOLOGY Ltd."
+  ],
+  [
+   "78:BE:81",
+   "FN-LINK TECHNOLOGY Ltd."
+  ],
+  [
+   "F4:3C:3B",
+   "HUNAN FN-LINK TECHNOLOGY LIMITED"
+  ],
+  [
+   "48:46:C1",
+   "FN-LINK TECHNOLOGY LIMITED"
+  ],
+  [
+   "7C:88:99",
+   "FN-LINK TECHNOLOGY Ltd."
+  ],
+  [
+   "64:82:14",
+   "FN-LINK TECHNOLOGY Ltd."
+  ],
+  [
+   "28:F5:2B",
+   "FN-LINK TECHNOLOGY Ltd."
+  ],
+  [
+   "54:F2:9F",
+   "HUNAN FN-LINK TECHNOLOGY LIMITED"
+  ],
+  [
+   "14:F5:F9",
+   "HUNAN FN-LINK TECHNOLOGY LIMITED"
+  ],
+  [
+   "10:BB:F3",
+   "HUNAN FN-LINK TECHNOLOGY LIMITED"
+  ],
+  [
+   "88:12:AC",
+   "HUNAN FN-LINK TECHNOLOGY LIMITED"
+  ],
+  [
+   "68:4E:05",
+   "HUNAN FN-LINK TECHNOLOGY LIMITED"
+  ],
+  [
+   "F0:B0:40",
+   "HUNAN FN-LINK TECHNOLOGY LIMITED"
+  ],
+  [
+   "30:95:87",
+   "HUNAN FN-LINK TECHNOLOGY LIMITED"
+  ],
+  [
+   "24:18:C6",
+   "HUNAN FN-LINK TECHNOLOGY LIMITED"
+  ],
+  [
+   "38:1D:D9",
+   "FN-LINK TECHNOLOGY LIMITED"
+  ],
+  [
+   "E0:B2:F1",
+   "FN-LINK TECHNOLOGY LIMITED"
+  ],
+  [
+   "44:87:63",
+   "FN-LINK TECHNOLOGY Ltd."
+  ],
+  [
+   "C0:09:25",
+   "FN-LINK TECHNOLOGY Ltd."
+  ],
+  [
+   "5C:C5:63",
+   "HUNAN FN-LINK TECHNOLOGY LIMITED"
+  ],
+  [
+   "2C:D2:6B",
+   "FN-LINK TECHNOLOGY LIMITED"
+  ],
+  [
+   "18:BB:26",
+   "FN-LINK TECHNOLOGY LIMITED"
+  ],
+  [
+   "0C:9A:42",
+   "FN-LINK TECHNOLOGY LIMITED"
+  ],
+  [
+   "AC:35:EE",
+   "FN-LINK TECHNOLOGY LIMITED"
+  ],
+  [
+   "54:C9:DF",
+   "FN-LINK TECHNOLOGY LIMITED"
+  ],
+  [
+   "34:C3:D2",
+   "FN-LINK TECHNOLOGY LIMITED"
+  ],
+  [
+   "E8:5C:5F",
+   "FN-LINK TECHNOLOGY Ltd."
+  ],
+  [
+   "58:E4:EB",
+   "FN-LINK TECHNOLOGY Ltd."
+  ]
+ ],
+ "wyze": [
+  [
+   "D0:3F:27",
+   "Wyze Labs Inc"
+  ],
+  [
+   "80:48:2C",
+   "Wyze Labs Inc"
+  ],
+  [
+   "7C:78:B2",
+   "Wyze Labs Inc"
+  ],
+  [
+   "2C:AA:8E",
+   "Wyze Labs Inc"
+  ]
+ ],
+ "motorola_solutions": [
+  [
+   "00:04:7D",
+   "Motorola Solutions Inc."
+  ],
+  [
+   "10:74:6F",
+   "MOTOROLA SOLUTIONS MALAYSIA SDN. BHD."
+  ],
+  [
+   "00:1F:92",
+   "Motorola Solutions Inc."
+  ],
+  [
+   "4C:CC:34",
+   "Motorola Solutions Inc."
+  ],
+  [
+   "00:18:85",
+   "Motorola Solutions Inc."
+  ],
+  [
+   "B8:E2:8C",
+   "MOTOROLA SOLUTIONS MALAYSIA SDN. BHD."
+  ]
+ ],
+ "arlo": [
+  [
+   "FC:9C:98",
+   "Arlo Technology"
+  ],
+  [
+   "68:49:B2",
+   "CARLO GAVAZZI LTD"
+  ],
+  [
+   "00:E0:F2",
+   "ARLOTTO COMNET, INC."
+  ],
+  [
+   "48:62:64",
+   "Arlo Technology"
+  ],
+  [
+   "00:19:EE",
+   "CARLO GAVAZZI CONTROLS SPA-Controls Division"
+  ],
+  [
+   "00:50:A1",
+   "CARLO GAVAZZI, INC."
+  ],
+  [
+   "A4:11:62",
+   "Arlo Technology"
+  ]
+ ],
+ "dahua": [
+  [
+   "74:C9:29",
+   "Zhejiang Dahua Technology Co., Ltd."
+  ],
+  [
+   "6C:1C:71",
+   "Zhejiang Dahua Technology Co., Ltd."
+  ],
+  [
+   "08:ED:ED",
+   "Zhejiang Dahua Technology Co., Ltd."
+  ],
+  [
+   "E0:2E:FE",
+   "Zhejiang Dahua Technology Co., Ltd."
+  ],
+  [
+   "40:7A:A4",
+   "ZHEJIANG DAHUA TECHNOLOGYCO.,LTD"
+  ],
+  [
+   "5C:F5:1A",
+   "Zhejiang Dahua Technology Co., Ltd."
+  ],
+  [
+   "FC:5F:49",
+   "Zhejiang Dahua Technology Co., Ltd."
+  ],
+  [
+   "24:52:6A",
+   "Zhejiang Dahua Technology Co., Ltd."
+  ],
+  [
+   "90:02:A9",
+   "Zhejiang Dahua Technology Co., Ltd."
+  ],
+  [
+   "E0:50:8B",
+   "Zhejiang Dahua Technology Co., Ltd."
+  ],
+  [
+   "C4:AA:C4",
+   "Zhejiang Dahua Technology Co., Ltd."
+  ],
+  [
+   "A0:BD:1D",
+   "Zhejiang Dahua Technology Co., Ltd."
+  ],
+  [
+   "9C:14:63",
+   "Zhejiang Dahua Technology Co., Ltd."
+  ],
+  [
+   "BC:32:5F",
+   "Zhejiang Dahua Technology Co., Ltd."
+  ],
+  [
+   "38:AF:29",
+   "Zhejiang Dahua Technology Co., Ltd."
+  ],
+  [
+   "F8:CE:07",
+   "ZHEJIANG DAHUA TECHNOLOGYCO.,LTD"
+  ],
+  [
+   "4C:99:E8",
+   "ZHEJIANG DAHUA TECHNOLOGYCO.,LTD"
+  ],
+  [
+   "8C:E9:B4",
+   "Zhejiang Dahua Technology Co., Ltd."
+  ],
+  [
+   "14:A7:8B",
+   "Zhejiang Dahua Technology Co., Ltd."
+  ],
+  [
+   "4C:11:BF",
+   "Zhejiang Dahua Technology Co., Ltd."
+  ],
+  [
+   "64:FD:29",
+   "Zhejiang Dahua Technology Co., Ltd."
+  ],
+  [
+   "98:F9:CC",
+   "Zhejiang Dahua Technology Co., Ltd."
+  ],
+  [
+   "D4:43:0E",
+   "Zhejiang Dahua Technology Co., Ltd."
+  ],
+  [
+   "F4:B1:C2",
+   "Zhejiang Dahua Technology Co., Ltd."
+  ],
+  [
+   "3C:E3:6B",
+   "Zhejiang Dahua Technology Co., Ltd."
+  ],
+  [
+   "FC:B6:9D",
+   "Zhejiang Dahua Technology Co., Ltd."
+  ],
+  [
+   "E4:24:6C",
+   "Zhejiang Dahua Technology Co., Ltd."
+  ],
+  [
+   "C0:39:5A",
+   "Zhejiang Dahua Technology Co., Ltd."
+  ],
+  [
+   "B4:4C:3B",
+   "Zhejiang Dahua Technology Co., Ltd."
+  ],
+  [
+   "3C:EF:8C",
+   "Zhejiang Dahua Technology Co., Ltd."
+  ],
+  [
+   "30:DD:AA",
+   "ZHEJIANG DAHUA TECHNOLOGYCO.,LTD"
+  ]
+ ],
+ "axis": [
+  [
+   "B8:A4:4F",
+   "Axis Communications AB"
+  ],
+  [
+   "00:40:8C",
+   "Axis Communications AB"
+  ],
+  [
+   "E8:27:25",
+   "Axis Communications AB"
+  ],
+  [
+   "AC:CC:8E",
+   "Axis Communications AB"
+  ]
+ ],
+ "ring": [
+  [
+   "54:E0:19",
+   "Ring LLC"
+  ],
+  [
+   "AC:9F:C3",
+   "Ring LLC"
+  ],
+  [
+   "CC:3B:FB",
+   "Ring LLC"
+  ],
+  [
+   "5C:47:5E",
+   "Ring LLC"
+  ],
+  [
+   "9C:76:13",
+   "Ring LLC"
+  ],
+  [
+   "34:3E:A4",
+   "Ring LLC"
+  ],
+  [
+   "18:7F:88",
+   "Ring LLC"
+  ],
+  [
+   "C4:DB:AD",
+   "Ring LLC"
+  ],
+  [
+   "64:9A:63",
+   "Ring LLC"
+  ],
+  [
+   "90:48:6C",
+   "Ring LLC"
+  ],
+  [
+   "24:2B:D6",
+   "Ring LLC"
+  ]
+ ],
+ "shenzhen_bilian": [
+  [
+   "20:32:33",
+   "SHENZHEN BILIAN ELECTRONIC CO.\uff0cLTD"
+  ],
+  [
+   "0C:8C:24",
+   "SHENZHEN BILIAN ELECTRONIC CO.\uff0cLTD"
+  ],
+  [
+   "10:A4:BE",
+   "SHENZHEN BILIAN ELECTRONIC CO.\uff0cLTD"
+  ],
+  [
+   "CC:64:1A",
+   "SHENZHEN BILIAN ELECTRONIC CO.\uff0cLTD"
+  ],
+  [
+   "14:5D:34",
+   "SHENZHEN BILIAN ELECTRONIC CO.\uff0cLTD"
+  ],
+  [
+   "94:BA:06",
+   "SHENZHEN BILIAN ELECTRONIC CO.\uff0cLTD"
+  ],
+  [
+   "A0:9F:10",
+   "SHENZHEN BILIAN ELECTRONIC CO.\uff0cLTD"
+  ],
+  [
+   "38:01:46",
+   "SHENZHEN BILIAN ELECTRONIC CO.\uff0cLTD"
+  ],
+  [
+   "E0:B9:4D",
+   "SHENZHEN BILIAN ELECTRONIC CO.\uff0cLTD"
+  ],
+  [
+   "28:F3:66",
+   "Shenzhen Bilian electronic CO.,LTD"
+  ],
+  [
+   "C4:3C:B0",
+   "SHENZHEN BILIAN ELECTRONIC CO.\uff0cLTD"
+  ],
+  [
+   "F0:C8:14",
+   "SHENZHEN BILIAN ELECTRONIC CO.\uff0cLTD"
+  ],
+  [
+   "0C:CF:89",
+   "SHENZHEN BILIAN ELECTRONIC CO.\uff0cLTD"
+  ],
+  [
+   "7C:A7:B0",
+   "SHENZHEN BILIAN ELECTRONIC CO.\uff0cLTD"
+  ],
+  [
+   "74:EE:2A",
+   "SHENZHEN BILIAN ELECTRONIC CO.\uff0cLTD"
+  ],
+  [
+   "14:6B:9C",
+   "SHENZHEN BILIAN ELECTRONIC CO.\uff0cLTD"
+  ],
+  [
+   "44:33:4C",
+   "Shenzhen Bilian electronic CO.,LTD"
+  ],
+  [
+   "AC:A2:13",
+   "Shenzhen Bilian electronic CO.,LTD"
+  ],
+  [
+   "3C:33:00",
+   "Shenzhen Bilian electronic CO.,LTD"
+  ],
+  [
+   "38:7A:CC",
+   "SHENZHEN BILIAN ELECTRONIC CO.\uff0cLTD"
+  ],
+  [
+   "2C:C3:E6",
+   "SHENZHEN BILIAN ELECTRONIC CO.\uff0cLTD"
+  ],
+  [
+   "34:7D:E4",
+   "SHENZHEN BILIAN ELECTRONIC CO.\uff0cLTD"
+  ],
+  [
+   "60:FB:00",
+   "SHENZHEN BILIAN ELECTRONIC CO.\uff0cLTD"
+  ],
+  [
+   "44:01:BB",
+   "SHENZHEN BILIAN ELECTRONIC CO.\uff0cLTD"
+  ],
+  [
+   "20:F4:1B",
+   "Shenzhen Bilian electronic CO.,LTD"
+  ],
+  [
+   "98:03:CF",
+   "SHENZHEN BILIAN ELECTRONIC CO.\uff0cLTD"
+  ],
+  [
+   "C8:FE:0F",
+   "SHENZHEN BILIAN ELECTRONIC CO.\uff0cLTD"
+  ],
+  [
+   "A8:B5:8E",
+   "SHENZHEN BILIAN ELECTRONIC CO.\uff0cLTD"
+  ],
+  [
+   "B4:6D:C2",
+   "SHENZHEN BILIAN ELECTRONIC CO.\uff0cLTD"
+  ],
+  [
+   "30:7B:C9",
+   "SHENZHEN BILIAN ELECTRONIC CO.\uff0cLTD"
+  ],
+  [
+   "54:EF:33",
+   "SHENZHEN BILIAN ELECTRONIC CO.\uff0cLTD"
+  ],
+  [
+   "EC:3D:FD",
+   "SHENZHEN BILIAN ELECTRONIC CO.\uff0cLTD"
+  ],
+  [
+   "08:EA:40",
+   "SHENZHEN BILIAN ELECTRONIC CO.\uff0cLTD"
+  ],
+  [
+   "78:22:88",
+   "SHENZHEN BILIAN ELECTRONIC CO.\uff0cLTD"
+  ],
+  [
+   "FC:23:CD",
+   "SHENZHEN BILIAN ELECTRONIC CO.\uff0cLTD"
+  ],
+  [
+   "88:49:2D",
+   "SHENZHEN BILIAN ELECTRONIC CO.\uff0cLTD"
+  ]
+ ],
+ "parrot": [
+  [
+   "90:3A:E6",
+   "PARROT SA"
+  ],
+  [
+   "00:12:1C",
+   "PARROT SA"
+  ],
+  [
+   "90:03:B7",
+   "PARROT SA"
+  ],
+  [
+   "A0:14:3D",
+   "PARROT SA"
+  ],
+  [
+   "00:26:7E",
+   "PARROT SA"
+  ]
+ ],
+ "vuzix": [
+  [
+   "60:99:D1",
+   "Vuzix / Lenovo"
+  ],
+  [
+   "98:DA:92",
+   "Vuzix Corporation"
+  ]
+ ],
+ "utility_inc": [
+  [
+   "00:16:ED",
+   "Utility, Inc"
+  ],
+  [
+   "00:09:BC",
+   "Utility, Inc"
+  ]
+ ],
+ "dji": [
+  [
+   "48:1C:B9",
+   "SZ DJI TECHNOLOGY CO.,LTD"
+  ],
+  [
+   "8C:58:23",
+   "SZ DJI TECHNOLOGY CO.,LTD"
+  ],
+  [
+   "0C:9A:E6",
+   "SZ DJI TECHNOLOGY CO.,LTD"
+  ],
+  [
+   "60:60:1F",
+   "SZ DJI TECHNOLOGY CO.,LTD"
+  ],
+  [
+   "E4:7A:2C",
+   "SZ DJI TECHNOLOGY CO.,LTD"
+  ],
+  [
+   "9C:5A:8A",
+   "DJI BAIWANG TECHNOLOGY CO LTD"
+  ],
+  [
+   "58:B8:58",
+   "SZ DJI TECHNOLOGY CO.,LTD"
+  ],
+  [
+   "34:D2:62",
+   "SZ DJI TECHNOLOGY CO.,LTD"
+  ],
+  [
+   "04:A8:5A",
+   "SZ DJI TECHNOLOGY CO.,LTD"
+  ]
+ ],
+ "sierra": [
+  [
+   "50:13:9D",
+   "Sierra Wireless, ULC"
+  ],
+  [
+   "84:DB:2F",
+   "Sierra Wireless, ULC"
+  ],
+  [
+   "64:CE:6E",
+   "Sierra Wireless, ULC"
+  ],
+  [
+   "00:14:3E",
+   "AirLink Communications, Inc."
+  ],
+  [
+   "CC:93:4A",
+   "Sierra Wireless, ULC"
+  ],
+  [
+   "00:A0:D5",
+   "Sierra Wireless, ULC"
+  ],
+  [
+   "28:A3:31",
+   "Sierra Wireless, ULC"
+  ]
+ ],
+ "meta": [
+  [
+   "48:05:60",
+   "Meta Platforms, Inc."
+  ],
+  [
+   "CC:A1:74",
+   "Meta Platforms, Inc."
+  ],
+  [
+   "C0:DD:8A",
+   "Meta Platforms, Inc."
+  ],
+  [
+   "D0:B3:C2",
+   "Meta Platforms, Inc."
+  ],
+  [
+   "88:25:08",
+   "Meta Platforms, Inc."
+  ],
+  [
+   "94:F9:29",
+   "Meta Platforms, Inc."
+  ],
+  [
+   "D4:D6:59",
+   "Meta Platforms, Inc."
+  ],
+  [
+   "2C:26:17",
+   "Oculus VR, LLC"
+  ],
+  [
+   "48:57:DD",
+   "Facebook Inc"
+  ],
+  [
+   "78:C4:FA",
+   "Meta Platforms, Inc."
+  ],
+  [
+   "B4:17:A8",
+   "Meta Platforms, Inc."
+  ],
+  [
+   "50:99:03",
+   "Meta Platforms, Inc."
+  ],
+  [
+   "A4:0E:2B",
+   "Facebook Inc"
+  ],
+  [
+   "80:F3:EF",
+   "Meta Platforms, Inc."
+  ],
+  [
+   "84:57:F7",
+   "Meta Platforms, Inc."
+  ]
+ ],
+ "ezviz": [
+  [
+   "64:F2:FB",
+   "Hangzhou Ezviz Software Co.,Ltd."
+  ],
+  [
+   "94:EC:13",
+   "Hangzhou Ezviz Software Co.,Ltd."
+  ],
+  [
+   "EC:97:E0",
+   "Hangzhou Ezviz Software Co.,Ltd."
+  ],
+  [
+   "78:A6:A0",
+   "Hangzhou Ezviz Software Co.,Ltd."
+  ],
+  [
+   "58:8F:CF",
+   "Hangzhou Ezviz Software Co.,Ltd."
+  ],
+  [
+   "78:C1:AE",
+   "Hangzhou Ezviz Software Co.,Ltd."
+  ],
+  [
+   "54:D6:0D",
+   "Hangzhou Ezviz Software Co.,Ltd."
+  ],
+  [
+   "0C:A6:4C",
+   "Hangzhou Ezviz Software Co.,Ltd."
+  ],
+  [
+   "20:BB:BC",
+   "Hangzhou Ezviz Software Co.,Ltd."
+  ],
+  [
+   "34:C6:DD",
+   "Hangzhou Ezviz Software Co.,Ltd."
+  ],
+  [
+   "AC:1C:26",
+   "Hangzhou Ezviz Software Co.,Ltd."
+  ]
+ ],
+ "luxottica": [
+  [
+   "80:AA:1C",
+   "Luxottica Tristar (Dongguan) Optical Co.,Ltd"
+  ],
+  [
+   "98:59:49",
+   "LUXOTTICA GROUP S.P.A."
+  ]
+ ],
+ "peplink": [
+  [
+   "D4:13:F8",
+   "Peplink International Ltd."
+  ],
+  [
+   "A8:C0:EA",
+   "Pepwave Limited"
+  ],
+  [
+   "00:1A:DD",
+   "PePWave Ltd"
+  ],
+  [
+   "00:11:6E",
+   "Peplink International Ltd."
+  ],
+  [
+   "10:56:CA",
+   "Peplink International Ltd."
+  ]
+ ],
+ "watchguard_video": [
+  [
+   "00:1D:96",
+   "WatchGuard Video"
+  ]
+ ],
+ "inseego": [
+  [
+   "00:15:FF",
+   "Inseego Wireless, Inc"
+  ],
+  [
+   "28:80:A2",
+   "Inseego Wireless, Inc"
+  ],
+  [
+   "18:EE:86",
+   "Inseego Wireless, Inc"
+  ],
+  [
+   "E0:86:14",
+   "Inseego Wireless, Inc"
+  ],
+  [
+   "78:0C:71",
+   "Inseego Wireless, Inc"
+  ]
+ ],
+ "ingenic": [
+  [
+   "D0:31:10",
+   "Ingenic Semiconductor Co.,Ltd"
+  ],
+  [
+   "54:7F:54",
+   "INGENICO"
+  ],
+  [
+   "54:E1:40",
+   "INGENICO"
+  ],
+  [
+   "38:EF:E3",
+   "INGENICO TERMINALS SAS"
+  ],
+  [
+   "00:03:81",
+   "Ingenico International"
+  ],
+  [
+   "B4:00:16",
+   "INGENICO TERMINALS SAS"
+  ],
+  [
+   "10:1E:DA",
+   "INGENICO TERMINALS SAS"
+  ],
+  [
+   "44:D4:7F",
+   "INGENICO TERMINALS SAS"
+  ]
+ ],
+ "digital_ally": [
+  [
+   "00:23:BD",
+   "Digital Ally, Inc."
+  ]
+ ],
+ "hisilicon": [
+  [
+   "84:8A:59",
+   "Hisilicon Technologies Co., Ltd"
+  ]
+ ],
+ "skydio": [
+  [
+   "38:1D:14",
+   "Skydio Inc."
+  ]
+ ],
+ "axon_taser": [
+  [
+   "00:25:DF",
+   "Axon Enterprise, Inc."
+  ]
+ ],
+ "cradlepoint": [
+  [
+   "00:30:44",
+   "CradlePoint, Inc"
+  ],
+  [
+   "00:E0:1C",
+   "CradlePoint, Inc"
+  ]
+ ],
+ "reolink": [
+  [
+   "EC:71:DB",
+   "Reolink Innovation Limited"
+  ]
+ ]
+}

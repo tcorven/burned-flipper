@@ -1,0 +1,18 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 T. Corven
+App(
+    appid="burned",
+    name="Burned",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="privacy_radar_app",
+    requires=["gui", "storage", "notification"],
+    stack_size=4 * 1024,
+    order=95,
+    sources=["*.c", "!host_tests"],
+    fap_category="GPIO/ESP",
+    fap_icon="burned.png",
+    fap_file_assets="files",
+    fap_version="1.0",
+    fap_author="T. Corven",
+    fap_description="Burned: Surveillance Detector. Listen-only educational scanner: an ESP32 hears BLE/Wi-Fi and flags body cams, smart glasses, vehicle routers, drones, hidden cams and ALPR",
+)
